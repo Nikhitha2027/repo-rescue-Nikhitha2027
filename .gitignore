@@ -1,0 +1,5 @@
+.env
+node_modules/
+debug.log
+notes-old.txt
+untitled.txt
