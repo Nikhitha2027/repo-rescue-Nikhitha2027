@@ -10,4 +10,4 @@
 3. Open http://localhost:3000/notices in a browser.
 
 ## Linked issue
-Closes #1
+Closes #<issue number>
