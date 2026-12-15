@@ -1,41 +1,40 @@
 # Campus Notice Board
 
-A simple Node.js HTTP API that allows students to view campus club notices and check the application's health status.
+A simple Node.js HTTP API that lets students view campus club notices and check the app's health status.
 
-## Project Overview
+**Tech stack:** Node.js (18 or later), built-in `http` module and Node's built-in test runner. No external dependencies.
 
-The Campus Notice Board provides a central place for students to access announcements from different campus clubs.
-
-For more details, see [Product Requirements Document](docs/PRD.md).
+For product details, see the [PRD](docs/PRD.md).
 
 ## Prerequisites
 
-- Node.js installed on your system.
-- Git installed on your system.
+- Node.js 18 or later
+- Git
 
-## Project Setup
+## Setup
 
-1. Clone the repository:
+```bash
+git clone https://github.com/Nikhitha2027/repo-rescue-Nikhitha2027.git
+cd repo-rescue-Nikhitha2027
+npm install
+cp .env.example .env
+```
 
-   git clone <repository-url>
+On Windows PowerShell, use `Copy-Item .env.example .env` instead of `cp`.
 
-2. Navigate to the project directory:
+## Run
 
-   cd repo-rescue-Nikhitha2027
+```bash
+npm start
+```
 
-3. (Optional) Create a local `.env` file using `.env.example` as a reference.
+The app runs at http://localhost:3000. Check it works by opening http://localhost:3000/health.
 
-## Running the Application
+## Test
 
-Start the server:
-
-    npm start
-
-The application runs at:
-
-    http://localhost:3000
-
-The default port is 3000. You can configure a different port using the PORT environment variable.
+```bash
+npm test
+```
 
 ## API Endpoints
 
@@ -44,40 +43,26 @@ The default port is 3000. You can configure a different port using the PORT envi
 | GET | /notices | Returns all campus club notices |
 | GET | /health | Returns the application health status |
 
-## Running Tests
-
-Run the test suite using:
-
-    npm test
-
-The tests use Node.js's built-in test runner.
-
-## Project Structure
-
-    .
-    +-- .github/
-    ¦   +-- pull_request_template.md
-    +-- docs/
-    ¦   +-- PRD.md
-    ¦   +-- PROBLEM_STATEMENT.md
-    +-- src/
-    ¦   +-- server.js
-    +-- tests/
-    ¦   +-- notices.test.js
-    +-- .env.example
-    +-- .gitignore
-    +-- package.json
-    +-- README.md
-
 ## Environment Variables
-
-The application supports the following environment variable:
 
 | Variable | Description | Default |
 |----------|-------------|---------|
 | PORT | Port used by the HTTP server | 3000 |
 
-Never commit your actual `.env` file or expose sensitive credentials.
+Real values live in your local `.env`, which is never committed. Use `.env.example` as the template.
+
+## Project Structure
+
+```
+.github/pull_request_template.md
+docs/PRD.md, PROBLEM_STATEMENT.md
+src/server.js
+tests/notices.test.js
+.env.example
+.gitignore
+package.json
+README.md
+```
 
 ## License
 
